@@ -71,6 +71,40 @@ export default function CaseSteps() {
       }}
     >
        <NavBar />
+      <div className="w-full relative mb-6 md:mb-12" style={{ overflow: "hidden" }}>
+     
+        <img
+          src="/images/how_it_works.png"
+          alt="Section banner"
+          className="w-full h-[220px] md:h-[350px] lg:h-[420px] object-cover block"
+          style={{ width: "100%" }}
+        />
+
+        <div
+          className="absolute top-0 left-0 w-full h-full"
+          style={{
+            background: "rgba(0, 0, 0, 0.45)",
+            zIndex: 1,
+            pointerEvents: "none",
+          }}
+        />
+     
+        <div
+          className="absolute top-0 left-0 w-full h-full flex items-center justify-center"
+          style={{ zIndex: 2, pointerEvents: "none" }}
+        >
+          <h1
+            className="text-white text-3xl md:text-5xl lg:text-6xl font-bold tracking-wide"
+            style={{
+              fontFamily: poppins.style.fontFamily,
+              letterSpacing: "0.05em",
+              textShadow: "0 2px 24px rgba(0,0,0,0.7)",
+            }}
+          >
+            How it works
+          </h1>
+        </div>
+      </div>
       <div className="w-full max-w-7xl mx-auto py-8 md:py-16 flex flex-col gap-12 md:gap-20">
         {steps.map(
           ({ number, title, text, img, imgAlt, reverse }, idx) => (
