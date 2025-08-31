@@ -1,3 +1,5 @@
+'use client';
+
 import { IconBaseProps } from "react-icons";
 import {
   FaWhatsapp as FaWhatsappIcon,
